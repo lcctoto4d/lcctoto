@@ -1,0 +1,361 @@
+<!doctype html>
+<html amp lang="id">
+
+<head>
+
+<meta charset="utf-8">
+
+<script async src="https://cdn.ampproject.org/v0.js"></script>
+
+<meta name="viewport"
+content="width=device-width,minimum-scale=1,initial-scale=1">
+
+<title>LCCTOTO</title>
+
+<link rel="canonical" href="./">
+
+<style amp-boilerplate>
+body{
+-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;
+animation:-amp-start 8s steps(1,end) 0s 1 normal both
+}
+
+@keyframes -amp-start{
+from{visibility:hidden}
+to{visibility:visible}
+}
+</style>
+
+<noscript>
+<style amp-boilerplate>
+body{
+animation:none
+}
+</style>
+</noscript>
+
+<style amp-custom>
+
+/* BODY */
+
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    background:#00000000;
+
+    font-family:Arial,sans-serif;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:15px;
+
+    overflow:hidden;
+
+}
+
+/* CONTAINER */
+
+.container{
+
+    width:100%;
+
+    max-width:390px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+/* CARD */
+
+.card{
+
+    position:relative;
+
+    width:100%;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    padding:3px;
+
+    box-shadow:
+    0 0 25px #a855f7,
+    0 0 50px #00ffee;
+
+}
+
+/* RGB BORDER */
+
+.card::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:300%;
+    height:300%;
+
+    top:-100%;
+    left:-100%;
+
+    background:
+    conic-gradient(
+        transparent 85%,
+        #a855f7 92%,
+        #00ffee 96%,
+        #7c3aed 100%
+    );
+
+    animation:borderRotate 4s linear infinite;
+
+}
+
+/* GLASS SHINE */
+
+.card::after{
+
+    content:'';
+
+    position:absolute;
+
+    top:0;
+    left:-150%;
+
+    width:60%;
+    height:100%;
+
+    background:
+    linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,0.18),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    z-index:5;
+
+    animation:glassShine 1.8s linear infinite;
+
+}
+
+/* INNER CARD */
+
+.card-inner{
+
+    position:relative;
+
+    z-index:2;
+
+    background:
+    rgba(5,5,5,0.95);
+
+    border-radius:25px;
+
+    padding:12px;
+
+    overflow:hidden;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+}
+
+/* IMAGE */
+
+amp-img{
+
+    display:block;
+
+    width:100%;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+/* BUTTONS */
+
+.buttons{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    align-items:center;
+
+    margin-top:18px;
+
+}
+
+/* BUTTON */
+
+.buttons a{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    width:180px;
+
+    height:42px;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    font-size:14px;
+
+    color:white;
+
+    background:
+    linear-gradient(
+    180deg,
+    #ff1a1a,
+    #a80000
+    );
+
+    box-shadow:
+    0 0 15px rgba(255,0,0,0.5);
+
+    transition:0.3s;
+
+}
+
+/* BUTTON HOVER */
+
+.buttons a:hover{
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 20px #ff0000,
+    0 0 40px #ff6600;
+
+}
+
+/* CLOSE BUTTON */
+
+.close-btn{
+
+    position:absolute;
+
+    top:10px;
+    right:10px;
+
+    z-index:1000;
+
+    width:24px;
+    height:24px;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    border-radius:50%;
+
+    background:
+    rgba(0,0,0,0.7);
+
+    color:white;
+
+    font-size:14px;
+
+    box-shadow:
+    0 0 10px #fff;
+
+}
+
+/* BORDER ANIMATION */
+
+@keyframes borderRotate{
+
+    0%{
+        transform:rotate(0deg);
+    }
+
+    100%{
+        transform:rotate(360deg);
+    }
+
+}
+
+/* GLASS SHINE */
+
+@keyframes glassShine{
+
+    0%{
+        left:-150%;
+    }
+
+    100%{
+        left:180%;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <div class="card-inner">
+
+            <amp-img
+            src="gambar/banner.png"
+            width="500"
+            height="500"
+            layout="responsive">
+            </amp-img>
+
+            <div class="buttons">
+
+                <a href="https://lcctoto4d33.com/register?referral_code=reddevils"
+                target="_blank">
+
+                    LOGIN
+
+                </a>
+
+                <a href="https://lcctoto4d33.com/register?referral_code=reddevils"
+                target="_blank">
+
+                    DAFTAR
+
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
